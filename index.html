@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOGINFORM</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" 
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="content"> <!-- formu kapsayan ana kutu-->
+    <form action=""><!--giriş formu başlatılıyor-->
+      <h2>Login</h2>
+
+      <div class="input-box"> <!--kullanıcı adı ve kutusu-->
+        <input type="text" placeholder="Username" required /> <!--kullanıcı adını girme alanı -->
+        <i class="ri-user-fill"></i><!-- Kullanıcı ikonu-->
+      </div>
+
+      <div class="input-box"><!-- Şifre kutusu -->
+        <input
+          type="password" 
+          id="password"
+          placeholder="Password"
+          required
+          autocomplete="new-password"
+        /><!--1.Javascript erişimi için ID 2.Kutu İçinde gri yazı 3.boş geçilemez 4.tarayıcı otomatik doldurmasın -->
+        <i class="ri-eye-off-fill toggle-password" id="togglePassword"></i> <!--göz ikonu şifreyi göster/gizli-->
+      </div>
+      <div class="remember"><!--beni hatırla kısmı-->
+        <label><input type="checkbox" /> Remember me</label><!--Beni hatırla kutusu-->
+        <a href="#">Forgot Password</a><!--şifremi unuttum linki-->
+      </div>
+
+      <button type="submit" class="btnn">Login</button> <!--giriş butonu-->
+
+      <div class="button"><!--sosyal medya girişleri-->
+        <a href="#"><i class="ri-google-fill"></i> Google</a><!--google butonu-->
+        --
+        <a href="#"><i class="ri-facebook-fill"></i> Facebook</a><!--facebook butonu-->
+      </div>
+    </form>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

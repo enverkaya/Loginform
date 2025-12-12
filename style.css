@@ -1,0 +1,181 @@
+* {
+    margin: 0; /*Tüm elemanların dış boşluğunu sıfırlar*/
+    padding: 0;/*Tüm elemanların iç boşluğunu sıfırlar*/
+    box-sizing: border-box;/*Genişlik hesaplamasını düzgün yapar*/
+    text-decoration: none;/*linklerdeki alt çizgiyi kaldırır*/
+    list-style-type: none;/*liste işaretlerini kaldırır*/
+    border: none;/*tüm kenarları sıfırlar*/
+    outline: none;/*odak çerçevesini kaldırır (focus outline) */
+    font-family: "Poppins",sans-serif;/*yazı tiplerini belirler*/
+    color: #fff;/*yazı rengi*/
+}
+
+body {
+    min-height: 100vh;/*sayfa yüksekliği ekranın  tamamı kadar olur*/
+    width: 100%;/*tam genişlik*/
+    display: flex;/*ortalamak içi flexbox kullanılır*/
+    align-items: center;/*dikey ortalama*/
+    justify-content: center;/*yatay ortalama*/
+    background-image: url(img/bg1.jpg);/*arka plan resmi*/
+    background-size: cover;/*resim ekrana tam oturur*/
+    background-position: center;/*resmi ortalar*/
+
+}
+
+.content {
+    width: 400px;/*kutunun genişliği*/
+    background: transparent;/*arka plan saydam*/
+    border: 2px solid rgba(255, 255, 255, 0.2);/*saydam beyaz kenarlık*/
+    backdrop-filter: blur(13px);/*arka planı bulanıklaştırır (Cam efekti)*/
+    padding: 20px;/*iç boşluk*/
+    border-radius: 12px;/*köşeleri yuvarlatır*/
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);/*gölge efekti*/
+    padding: 30px 35px;/*üst-alt 30px, sağ-sol 35px boşluk*/
+}
+
+.content h2 {
+    font-size: 38px;/*yazı boyutu*/
+    font-weight: 700;/*kalın yazı*/
+    text-align: center;/*ortalanmış başlık*/
+
+}
+
+.content .input-box {
+    position: relative;/*içindeki ikonun konumlandırılması için*/
+    width: 100%;
+    height: 55px;
+    margin: 30px 0;
+}
+
+.content .input-box input {
+    background: transparent;/*saydam arkaplan*/
+    width: 100%;
+    height: 100%;
+    border: 2px solid rgba(255, 255, 255, 0.2);/*saydam beyaz kenarlık*/
+    border-radius: 30px;/*yuvarlak köşeler*/
+    padding: 20px 45px 20px 20px;/*sağda ikon için boşluk*/
+    font-size: 16px;
+}
+
+input::placeholder {
+    color: #fff;/*placeholder yazısı rengi*/
+    font-size: 16px;/*yazı boyutu*/
+
+}
+
+.input-box i {
+    position: absolute;/*input içinde sabitlenmiş konum*/
+    top: 50%;/*dikey ortalama*/
+    right: 18px;/*sağdan 18 px uzak*/
+    transform: translateY(-50%);/*tam ortalamak için*/
+    font-size: 18px;
+    color: #fff;
+}
+
+.content .remember {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;/*aralarına boşluk koyar*/
+    margin-top: -16px 0 16px;
+}
+
+.remember label input {
+    accent-color: #fff;
+    margin-right: 4px;/*checkbox ile yazı arasındaki boşluk*/
+}
+
+.remember a {
+    color: #fff;
+    text-decoration: none;
+
+}
+
+.content h2 {
+    font-size: 38px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.content .input-box {
+    position: relative;
+    width: 100%;
+    height: 55px;
+    margin: 30px 0;
+}
+
+.content .input-box input {
+    background: transparent;
+    width: 100%;
+    height: 100%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    padding: 20px 45px 20px 20px;
+    font-size: 16px;
+}
+
+.button a {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;/*orta kalınlıkda yazı*/
+    text-decoration: none;
+
+}
+.button a i {
+    font-size: 20px;
+    margin-right: 8px;/*ikonla azı arasındaki başlık*/
+
+}
+.button a:hover {
+    opacity: 0.8;/*üzerine gelince şefaflık efekti*/
+
+}
+input[type="checkbox"] {
+    display: inline-block;/*yan yana göster*/
+    width: 15px;
+    height: 15px;
+    cursor: pointer;/*üzerine gelince el işareti*/
+
+}
+
+input::-ms-reveal,
+input::-ms-clear {
+    display: none;/*microsoft tarayacılardaki gereksiz ikonları gizler*/
+}
+
+input::-webkit-credentials-auto-fill-button,
+input::-webkit-clear-button,
+input::-webkit-inner-spin-button,
+input::-webkit-contacts-auto-fill-button {
+    display: none !important; /*Chrome daki otomatik doldurma butonlarını gizler*/
+    visibility: hidden !important;
+    pointer-events: none;
+    height: 0;
+    width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.btnn {
+    display: inline-block;/*buton satır içersinde blok gibi davranır*/
+    background: #fff;
+    color: #0a2862;
+    width: 100%;
+    border-radius: 30px;
+    font-size: 16px;
+    height: 45px;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    margin-bottom: 30px;
+    margin-top: 16px;
+}
+
+.button {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
